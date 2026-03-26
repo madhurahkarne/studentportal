@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Madhura Karne | Web Designer</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f6f8;
+    }
+
+    /* ---------- HERO ---------- */
+    .top-section {
+      background: linear-gradient(120deg, #29083d, #eef2f4);
+      padding: 120px 0 80px;
+      text-align: center;
+    }
+    .top-section h1 {
+      font-weight: 800;
+    }
+
+    /* ---------- DESIGNER BUTTON ---------- */
+    .designer-btn {
+      background: linear-gradient(135deg, #c5cccf, #764ba2);
+      color: white;
+      padding: 12px 35px;
+      border-radius: 50px;
+      border: none;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      transition: all 0.4s ease;
+      box-shadow: 0 10px 25px rgba(102,126,234,0.4);
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .designer-btn:hover {
+      transform: translateY(-4px) scale(1.03);
+      box-shadow: 0 18px 35px rgba(118,75,162,0.5);
+      color: #fff;
+    }
+
+    .designer-btn-outline {
+      background: transparent;
+      color: #764ba2;
+      border: 2px solid #764ba2;
+      padding: 12px 35px;
+      border-radius: 50px;
+      font-weight: 600;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+
+    .designer-btn-outline:hover {
+      background: linear-gradient(135deg, #c0c3ce, #764ba2);
+      color: white;
+      border-color: transparent;
+      box-shadow: 0 12px 25px rgba(118,75,162,0.4);
+    }
+
+    /* ---------- SECTION ---------- */
+    section {
+      padding: 70px 0;
+    }
+    .section-heading {
+      font-weight: 700;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    /* ---------- ABOUT CARD ---------- */
+    .about-card {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skill-pill {
+      background: #8fc0da;
+      border-radius: 50px;
+      padding: 10px 22px;
+      margin: 8px;
+      display: inline-block;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      font-weight: 500;
+    }
+
+    /* ---------- PROJECTS ---------- */
+    .project-box {
+      background: white;
+      border-radius: 18px;
+      padding: 25px;
+      height: 100%;
+      transition: 0.3s;
+    }
+    .project-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 35px rgba(0,0,0,0.15);
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact-section {
+      background: linear-gradient(135deg, #29083d, #8ebbd7);
+      color: white;
+      border-radius: 25px;
+      padding: 50px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #6c757d;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="top-section">
+  <h1 class="display-5">Madhura Karne</h1>
+  <p class="lead mt-3">
+    “As a beginner web developer, I am learning Bootstrap to design responsive and user-friendly websites.”
+  </p>
+
+  <div class="mt-4">
+    <a href="#contact" class="designer-btn me-3">Hire Me</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <h2 class="section-heading">About Me</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="about-card">
+          <p class="fs-5">
+           As a beginner web developer, I am learning Bootstrap to design responsive and user-friendly websites. I focus on creating clean layouts that work smoothly across different devices while continuously improving my web development skills.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <h2 class="section-heading">Skills</h2>
+    <div class="text-center">
+      <span class="skill-pill">HTML</span>
+      <span class="skill-pill">CSS</span>
+      <span class="skill-pill">JavaScript</span>
+      <span class="skill-pill">Bootstrap</span>
+      </div>
+      </div>
+      <div class="container">
+    <h2 class="section-heading">Current Learning Skills</h2>
+    <div class="text-center"><span class="skill-pill">Node.js</span>
+      <span class="skill-pill">JSON</span>
+      <span class="skill-pill">React </span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<!-- <section id="projects">
+  <div class="container">
+    <h2 class="section-heading">Projects</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="project-box">
+          <h5>Portfolio Website</h5>
+          <p>Modern responsive personal portfolio with designer UI.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="project-box">
+          <h5>Landing Page</h5>
+          <p>Creative landing page focused on user engagement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-section text-center">
+      <h2>Let’s Work Together</h2>
+      <p class="mt-3">Email: madhurahkarne@email.com</p>
+
+      <div class="mt-4">
+        <!-- <a href="#" class="designer-btn me-3">LinkedIn</a>
+        <a href="#" class="designer-btn-outline">GitHub</a> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Madhura Karne❤️
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
